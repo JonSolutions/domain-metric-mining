@@ -1,0 +1,39 @@
+{
+  "hidden": {
+    "dimension": 14,
+    "domains": 5,
+    "hard_negative_changes_per_round": [
+      0,
+      781,
+      148,
+      65,
+      48,
+      29
+    ],
+    "learned_active_rank": 11,
+    "one_round_metric_max_entry_difference": 0.0937114412399137,
+    "one_round_mining_digest_differs": true,
+    "query_count": 175,
+    "query_top1_changes_using_euclidean": 122,
+    "uncertified_queries_at_published_radius": 25,
+    "worst_certificate_rival_differs_from_ordinary_runner_up": 10
+  },
+  "public": {
+    "dimension": 10,
+    "domains": 4,
+    "hard_negative_changes_per_round": [
+      0,
+      417,
+      86,
+      48,
+      37
+    ],
+    "learned_active_rank": 9,
+    "one_round_metric_max_entry_difference": 0.08165751589349296,
+    "one_round_mining_digest_differs": true,
+    "query_count": 120,
+    "query_top1_changes_using_euclidean": 80,
+    "uncertified_queries_at_published_radius": 24,
+    "worst_certificate_rival_differs_from_ordinary_runner_up": 8
+  }
+}

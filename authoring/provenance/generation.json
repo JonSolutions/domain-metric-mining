@@ -1,0 +1,10 @@
+{
+  "generated_fixtures_sha256": {
+    "environment/data/problem.json": "741d6a9ddc75b9fead9758a590d2660313e2ad53ecd97ea8680ed522ebfde796",
+    "tests/hidden/problem.json": "0576e705b14fee9b28f38e54f2479c77f16906d4344f915a4027a1e8f75c89a6",
+    "tests/public_problem.json": "741d6a9ddc75b9fead9758a590d2660313e2ad53ecd97ea8680ed522ebfde796"
+  },
+  "generator": "authoring/generate.py",
+  "hidden_seed": 714299,
+  "public_seed": 731927
+}

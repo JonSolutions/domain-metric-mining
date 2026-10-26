@@ -1,0 +1,48 @@
+schema_version = "1.4"
+artifacts = ["/app/output/engine.py", "/app/output/model.json", "/app/output/mining.json", "/app/output/calibration.json", "/app/output/certificates.json", "/app/output/retrieval.json", "/app/output/audit.json"]
+
+[task]
+name = "afterquery/domain-metric-mining"
+version = "1.0.0"
+description = "Recover cross-domain embedding geometry, iteratively mine hard negatives under a constrained learned metric, and certify calibrated retrieval under input perturbations."
+keywords = ["machine-learning", "metric-learning", "retrieval", "hard-negative-mining", "domain-alignment", "conformal-prediction", "robustness"]
+
+[[task.authors]]
+name = "James Balamuta"
+email = "jamesbalutatre@gmail.com"
+
+[metadata]
+author_name = "James Balamuta"
+author_email = "jamesbalutatre@gmail.com"
+author_organization = "Independent Researcher"
+author_profile = "https://www.researchgate.net/profile/James-Balamuta"
+conflicts_of_interest = "None"
+category = "Science"
+domain = "mathematical-sciences"
+field = "statistics"
+subfield = "Geometric representation learning, hard-negative mining and conformal retrieval"
+subcategory = "Statistics & Machine Learning"
+tags = ["metric-learning", "robust-procrustes", "iterative-mining", "psd-projection", "conformal-retrieval", "adversarial-certification", "domain-shift"]
+expert_time_estimate_hours = 18
+relevant_experience = "Graduate-level machine learning or applied statistics with representation learning, numerical matrix optimization, distribution shift, conformal prediction, and certified retrieval."
+difficulty_explanation = "The data are deterministic synthetic multi-domain embedding records designed to resemble real retrieval systems whose providers use inconsistent feature frames, imperfect landmarks, and noisy class annotations. The scientific challenge is that alignment errors change hard negatives, the hard negatives change the learned geometry, the geometry changes prediction sets, and only then is robustness under query perturbation meaningful. Some metric eigenvalues become exactly zero and the nearest negatives change between rounds. A search-only or one-shot supervised metric learner cannot recover the specified output. In practice a senior ML research engineer or representation-learning scientist with numerical-optimization support would build and validate such an evaluation engine. An experienced engineer might need about 18 hours for a tested implementation, calibration, and independent cross-checks."
+solution_explanation = "The reference aligns each provider from robust weighted landmarks, then alternates between domain-balanced hard-negative mining and PSD/trace-constrained gradient optimization. It retains the final round's frozen mined set for provenance, computes domain-conditional finite-sample conformal distance thresholds, certifies top-1 retrieval by the exact norm-bounded difference of quadratic distances, and outputs all reports from one shared state. Its deterministic spectral projection is needed because both public and hidden instances have zero metric eigenvalues; direct Euclidean ranking and fixed negatives change the scientific result. See the README Reference solution section for the full accessible explanation."
+verification_explanation = "The verifier recomputes the public task with a separate SciPy SVD/eigendecomposition and per-triplet-gradient implementation, while the reference uses NumPy batched tensor contractions and vectorized eigensolvers. They implement the same published estimator and finite update contract; they are not statistically independent methods. Public/hidden calibration found maximum metric entry difference below 5e-14, loss difference below 2e-16, margin difference below 4e-13, and conformal threshold difference below 4e-13. Published 4e-5 absolute and 3e-6 relative bands leave ample room for normal cross-library numeric differences without accepting missing domain alignment, wrong mined IDs, non-PSD metrics, or incorrect certificates. Tests compare exact ID sets, round digests, nested JSON fields and hidden shape changes, and perturb input order, query selection, encoding and robustness radius. Submitted code runs as an unprivileged user with no access to root-owned hidden data, golden files, or reward logs."
+
+[agent]
+timeout_sec = 10800.0
+
+[verifier]
+timeout_sec = 7200.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 2400.0
+cpus = 8
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

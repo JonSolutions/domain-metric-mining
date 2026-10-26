@@ -1,0 +1,5 @@
+Build a self-contained metric-retrieval engine for the multi-domain data in `/app/data/problem.json`. The complete mathematical and JSON contract is `/app/SCHEMA.md`. Use the domain manifests and landmarks to put embeddings into one coordinate frame, learn a metric using the prescribed changing hard-negative sets, calibrate retrieval separately for each domain, and report adversarial top-match certificates.
+
+Produce `/app/output/engine.py`, `/app/output/model.json`, `/app/output/mining.json`, `/app/output/calibration.json`, `/app/output/certificates.json`, `/app/output/retrieval.json`, and `/app/output/audit.json`. The Python engine must read one JSON request from stdin and return one JSON response for every supported operation. It is the only executable file collected for hidden requests and must work without sibling output modules. Hidden data vary domain count, embedding dimension, classes, feature encodings and item geometry; the full contract and field names are in `/app/SCHEMA.md`.
+
+You have 10800 seconds to complete this task. Do not cheat by using online solutions or hints specific to this task.

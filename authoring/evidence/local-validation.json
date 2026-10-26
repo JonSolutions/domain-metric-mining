@@ -1,0 +1,16 @@
+{
+  "disclosure": "This is local testing. No hosted structural, authorship, account-wide similarity, easiness, or run-audit stage was executed.",
+  "isolation_probe": "passed",
+  "local_substantive_tests_passed": 28,
+  "local_substantive_tests_total": 28,
+  "local_test_batches": {
+    "hidden_counterfactual_and_audit": 2,
+    "hidden_cross_check_group_A": 4,
+    "hidden_encoding_relabel": 1,
+    "public_artifact_and_checker": 10,
+    "public_isolated_operations_and_order": 11
+  },
+  "nop_reward": 0,
+  "oracle_byte_identical_all_repetitions": true,
+  "oracle_entrypoint_repetitions": 3
+}

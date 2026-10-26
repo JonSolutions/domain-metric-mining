@@ -1,0 +1,8 @@
+{
+  "child_killed": true,
+  "child_pid": 1239,
+  "reward_after_probe": "0",
+  "reward_write_denied": true,
+  "sealed_read_denied": true,
+  "uid": 10001
+}

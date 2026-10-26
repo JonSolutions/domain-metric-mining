@@ -1,0 +1,20 @@
+{
+  "structural_checks": "LOCAL PASS: canonical metadata, no root launch.sh, full taxonomy, exact suffix, required registry fields and paths",
+  "ai_authorship_check": "NOT RUN: the hosted authorship model is not available locally; instruction manually reviewed for concise outcome-focused phrasing",
+  "similarity": "NOT RUN: the hosted account-wide similarity scanner is not available; local comparison finds distinct retrieval/mining mathematics versus prior graph, causal, spectral and point-process tasks",
+  "reference_verification": "LOCAL PASS: 3 repetitions of actual solution/solve.sh produce 7 byte-identical artifacts; no-change baseline reward=0",
+  "quality_review": {
+    "agentic": "Recover provider embeddings, iteratively learn a metric, calibrate prediction sets and certify retrieval across changing data geometry",
+    "anti_cheat": "Submitted executable is independently isolated; hidden/golden files and reward are unreadable/unwritable by UID 10001",
+    "binary_reward": "test.sh initializes reward 0 and sets 1 only after all pytest gates pass",
+    "difficulty_explanation": "README documents synthetic realism, practitioners, dependency chain, nontrivial shortcut probes, and grounded 18-hour human estimate",
+    "structured_schema": "SCHEMA defines every request field, output top-level key and nested graded key including hash input encoding and list ordering",
+    "verifier_isolation": "Root-owned hidden files, copied read-only submitted engine, no capabilities, no-new-privs, 1 GiB memory, process/file caps, UID-wide child cleanup",
+    "artifact_efficiency": "One self-contained engine and six reports; generated data reflect actual retrieval items rather than filler",
+    "independent_numerics": "Separate SciPy SVD/eigensolver and scalar triplet-gradient implementation; full estimator semantics remain shared"
+  },
+  "anti_cheat_probe": "LOCAL PASS: UID 10001 sealed read denied, reward write denied, child terminated, reward remains 0",
+  "easiness_probe": "NOT RUN: requires hosted target-agent trajectories; local shortcut probes are only diagnostic",
+  "difficulty_calibration": "NOT RUN: requires hosted agent-run outcomes rather than oracle/verifier success",
+  "run_audit": "NOT RUN: requires hosted judge and target-agent trajectories"
+}

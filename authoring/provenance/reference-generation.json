@@ -1,0 +1,6 @@
+{
+  "generator": "authoring/generate.py",
+  "hidden_reference_sha256": "100770e29a9b70e9247b03906bad2ca71a9eb6455bc17a9a8508dd5a16347280",
+  "hidden_seed": 714299,
+  "source": "tests/independent.py"
+}

@@ -1,0 +1,19 @@
+{
+  "certificate_margin_max_abs_difference": 3.94e-13,
+  "checker": "SciPy SVD/eigh, per-triplet scalar gradient; no solution import",
+  "conformal_threshold_max_abs_difference": 3.46e-13,
+  "exact_gates": [
+    "mined triples",
+    "round SHA-256",
+    "rank",
+    "labels and IDs",
+    "ordered retrieved results",
+    "nested JSON key names"
+  ],
+  "loss_max_abs_difference": 1.2e-16,
+  "metric_max_abs_entry_difference": 4.7e-14,
+  "published_matrix_atol": 4e-05,
+  "published_matrix_rtol": 3e-06,
+  "published_scalar_atol": 4e-05,
+  "published_scalar_rtol": 3e-06
+}
